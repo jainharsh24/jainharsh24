@@ -151,7 +151,7 @@ Developed and deployed an **AI-assisted medical report explanation system** that
 
 - 🏅 **SummerHacks 2026** — Developed a functional prototype during a 48-hour hackathon.
 - 🏅 **ByteShow Project Competition** — Recognized as a Top Performer for backend architecture and AI integration.
-- 💻 **250+ DSA Problems** solved on LeetCode.
+- 💻 **300+ DSA Problems** solved on LeetCode.
 - 📜 Completed an **Algorithmic Problem Solving** bootcamp.
 - 📱 Earned an **Android Studio Development** certification.
 
